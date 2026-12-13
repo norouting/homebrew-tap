@@ -4,6 +4,8 @@
 
 ## Install
 
+Review the [cask](Casks/gaze.rb) first. If Homebrew asks you to trust the cask, run `brew trust --cask norouting/tap/gaze` and repeat the install command.
+
 ```sh
 brew install --cask norouting/tap/gaze
 ```
